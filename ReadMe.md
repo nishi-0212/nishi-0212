@@ -2,7 +2,7 @@
 
 Welcome to my GitHub! 🚀  
 
-I am am final-year B.Tech student (ECE with AI) who enjoys building **reliable, explainable, and data-driven ML systems** — and questioning models when they sound *too confident* 👀  
+I am a final-year B.Tech student (ECE with AI) who enjoys building **reliable, explainable, and data-driven ML systems** — and questioning models when they sound *too confident* 👀  
 My interests span **Machine Learning, Data Science, CV, NLP, and LLM evaluation**, with a strong inclination towards research.
 
 📍 Delhi, India  
@@ -51,7 +51,6 @@ My interests span **Machine Learning, Data Science, CV, NLP, and LLM evaluation*
 ![Statistics](https://img.shields.io/badge/Statistics-Analysis-lightblue)
 
 
-
 ### 🧰 Libraries & Frameworks
 ![Python](https://img.shields.io/badge/Python-blue?logo=python)
 ![PyTorch](https://img.shields.io/badge/PyTorch-red?logo=pytorch)
@@ -59,7 +58,6 @@ My interests span **Machine Learning, Data Science, CV, NLP, and LLM evaluation*
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-blue?logo=scikit-learn)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers-yellow?logo=huggingface)
 ![FAISS](https://img.shields.io/badge/FAISS-Vector%20Search-lightgrey)
-
 
 
 ### ⚙️ Data & Dev Tools
@@ -80,7 +78,7 @@ My interests span **Machine Learning, Data Science, CV, NLP, and LLM evaluation*
 - Applied explainability techniques such as **Grad-CAM++ and Score-CAM** to analyze CNN decision-making
 - Explored responsible AI practices in **high-stakes Computer Vision applications**
 
-🔗 Repo: https://github.com/nishi-0212/MedXplain
+🔗 Repo: https://github.com/nishi-0212/explainable-medical-imaging-system
 
 ---
 
@@ -89,7 +87,7 @@ My interests span **Machine Learning, Data Science, CV, NLP, and LLM evaluation*
 - Verified claim-level correctness using **semantic retrieval and NLI-based verification**  
 - Designed interpretable verdicts to assess **LLM reliability and trustworthiness**  
 
-🔗 Repo: https://github.com/nishi-0212/LLM-Hallucination-Checker  
+🔗 Repo: https://github.com/nishi-0212/llm-hallucination-checker  
 
 ---
 
@@ -102,9 +100,6 @@ My interests span **Machine Learning, Data Science, CV, NLP, and LLM evaluation*
 ---
 
 
-
-
-
 ## 🌐 Connect with Me  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nishi-vishwakarma-378b8625b/)  
 📧 [nv.nishi0212@gmail.com](mailto:nv.nishi0212@gmail.com)  
@@ -112,4 +107,3 @@ My interests span **Machine Learning, Data Science, CV, NLP, and LLM evaluation*
 ---
 
 ⭐ *Curious about data, cautious about conclusions, and always learning.*
-
