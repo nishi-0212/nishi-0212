@@ -82,6 +82,15 @@ My work spans **AI agents, LLM evaluation, Machine Learning, Data Science, CV, a
 
 
 ## 📌 Featured Projects  
+### 🏗️ AI App Builder
+- Turns a plain-language idea into a **working app with code and tests**, and improves existing GitHub projects
+- Shows every change as a **reviewable diff** that can be applied, tested or undone
+- Runs code in a **sandboxed copy** and proposes fixes when tests fail, using free-tier or fully **local AI models**
+
+🔗 Repo: https://github.com/nishi-0212/ai-app-builder
+
+---
+
 ### 📐 ScopeGuard: Client Profitability Agent
 - Reads client contracts and checks every task, meeting and timesheet against them to find **unpaid extra work**
 - Shows the **real margin on each client** and warns before more out-of-scope work is accepted
