@@ -2,12 +2,13 @@
 
 Welcome to my GitHub! 🚀  
 
-I am a final-year B.Tech student (ECE with AI) who enjoys building **reliable, explainable, and data-driven ML systems** — and questioning models when they sound *too confident* 👀  
-My interests span **Machine Learning, Data Science, CV, NLP, and LLM evaluation**, with a strong inclination towards research.
+I am a **Software Development Engineer (SDE) at AIforBussiness** and a B.Tech graduate (ECE with AI) who builds **AI agents and reliable, explainable, data-driven ML systems** — and questions models when they sound *too confident* 👀  
+My work spans **AI agents, LLM evaluation, Machine Learning, Data Science, CV, and NLP**, with a strong inclination towards research.
 
 📍 Delhi, India  
-🎓 IGDTUW  
-🧠 ML | Data Science | Computer Vision | Natural Language Processing
+💼 SDE at AIforBussiness  
+🎓 B.Tech, ECE with AI — IGDTUW  
+🧠 AI Agents | LLMs | ML | Data Science | Computer Vision | NLP
 
 
 ---
@@ -16,8 +17,8 @@ My interests span **Machine Learning, Data Science, CV, NLP, and LLM evaluation*
 - 💡 Interested in **research-driven Machine Learning and Data Science**
 - 👁️ Enjoy working on **Computer Vision problems** involving representation learning and interpretability
 - 🔍 Curious about **model behavior, evaluation, and reliability**
-- 📊 Comfortable working end-to-end with data — from analysis to modeling to insights
-- 🌱 Passionate about building **AI-powered solutions** that solve real-world problems. 
+- 🤖 Building **AI agents for real business problems**, where every finding links back to its evidence
+- 📊 Comfortable working end-to-end — from data and modeling to APIs and full-stack apps
 - 🗺️ Fun fact: My itineraries are more detailed than a research paper, but still crowd-free.   
 
 ---
@@ -28,6 +29,7 @@ My interests span **Machine Learning, Data Science, CV, NLP, and LLM evaluation*
 ![Python](https://img.shields.io/badge/Python-blue)
 ![C++](https://img.shields.io/badge/C++-blue)
 ![SQL](https://img.shields.io/badge/SQL-lightgrey)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-orange)  
 
 ### 🧠 Machine Learning & Deep Learning
@@ -60,6 +62,13 @@ My interests span **Machine Learning, Data Science, CV, NLP, and LLM evaluation*
 ![FAISS](https://img.shields.io/badge/FAISS-Vector%20Search-lightgrey)
 
 
+### 🤖 AI Agents & Full-Stack
+![Groq](https://img.shields.io/badge/Groq-LLM%20Inference-f55036)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+
+
 ### ⚙️ Data & Dev Tools
 ![NumPy](https://img.shields.io/badge/NumPy-blue?logo=numpy)
 ![Pandas](https://img.shields.io/badge/Pandas-purple?logo=pandas)
@@ -73,6 +82,33 @@ My interests span **Machine Learning, Data Science, CV, NLP, and LLM evaluation*
 
 
 ## 📌 Featured Projects  
+### 📐 ScopeGuard: Client Profitability Agent
+- Reads client contracts and checks every task, meeting and timesheet against them to find **unpaid extra work**
+- Shows the **real margin on each client** and warns before more out-of-scope work is accepted
+- Drafts change requests with the evidence attached, and **rejects AI wording that contains numbers it didn't compute**
+
+🔗 Repo: https://github.com/nishi-0212/scopeguard
+
+---
+
+### 📦 ReturnLens: Returns Root-Cause Agent
+- Traces product returns to their likely cause: a **batch, supplier, carrier, listing or packaging change**
+- Combines complaint clustering (**TF-IDF + agglomerative clustering**) with **statistical testing** to separate patterns from noise
+- Calls a cause *confirmed* only when a **record documents it**, never on correlation alone
+
+🔗 Repo: https://github.com/nishi-0212/returnlens
+
+---
+
+### 🤝 Deal Rescue Agent
+- Finds stalled sales deals and explains **why they stalled**, linked to the exact emails, calls and CRM fields
+- Builds a **prioritised recovery plan** and drafts follow-up emails that need approval before sending
+- Removes invented evidence and drops unsupported findings through a **grounding check** on LLM output
+
+🔗 Repo: https://github.com/nishi-0212/deal-rescue
+
+---
+
 ### 🧠 Explainable Medical Imaging System (MedXplain)
 - Built deep learning pipelines for image classification with a focus on **interpretability and model transparency**
 - Applied explainability techniques such as **Grad-CAM++ and Score-CAM** to analyze CNN decision-making
